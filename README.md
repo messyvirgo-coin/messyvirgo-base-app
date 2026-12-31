@@ -1,5 +1,8 @@
 # Market Vibe Daily
 
+> [!WARNING]
+> **Retired.** This app is no longer needed or maintained. The Vercel project has been deleted, and `vercel.json` disables automatic Git deployments. The rest of this README is kept for reference only.
+
 **Market Vibe Daily** is a Farcaster Mini App that publishes **daily crypto market intel**: today’s regime + risk context and what traders typically do next, summarized in ~2 minutes (with a full report link). **Educational only — not financial advice.**
 
 - **Name**: Market Vibe Daily
@@ -9,8 +12,7 @@
 
 ## Live / Hosting
 
-- **Hosting**: Vercel (currently under a personal profile; this is temporary)
-- **Vercel project (temporary dashboard link)**: `https://vercel.com/michaels-projects-4f272b86/messyvirgo-base-app`
+- **Hosting**: none. The app was hosted on Vercel; the project has been deleted.
 
 ## Tech stack
 
